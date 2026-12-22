@@ -1,0 +1,20 @@
+{
+	"variants": {
+		"snowy=false": [
+			{"model": "minecraft:block/grass_block", "weight": 5},
+			{"model": "minecraft:block/grass_block", "y": 90, "weight": 5},
+			{"model": "minecraft:block/grass_block", "y": 180, "weight": 5},
+			{"model": "minecraft:block/grass_block", "y": 270, "weight": 5},
+			{"model": "minecraft:block/grass_block2", "weight": 5},
+			{"model": "minecraft:block/grass_block2", "y": 90, "weight": 5},
+			{"model": "minecraft:block/grass_block2", "y": 180, "weight": 5},
+			{"model": "minecraft:block/grass_block2", "y": 270, "weight": 5},
+		],
+		"snowy=true": [
+			{"model": "block/grass_block_snow"},
+			{"model": "block/grass_block_snow1"},
+			{"model": "block/grass_block_snow2"},
+			{"model": "block/grass_block_snow3"}
+		]
+	}
+}

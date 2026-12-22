@@ -15,6 +15,21 @@
       {
         "model": "minecraft:block/dirt_path",
         "y": 270
+      },
+      {
+        "model": "minecraft:block/dirt_path2"
+      },
+      {
+        "model": "minecraft:block/dirt_path2",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/dirt_path2",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/dirt_path2",
+        "y": 270
       }
     ]
   }

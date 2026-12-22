@@ -1,9 +1,10 @@
 {
-  "variants": {
-    "": [
-      {
-        "model": "minecraft:block/dirt"
-      }
-    ]
-  }
+    "variants": {
+        "": [
+            { "model": "block/dirt"},
+            { "model": "block/dirt2"},
+            { "model": "block/dirt3"},
+            { "model": "block/dirt4"}
+        ]
+    }
 }
